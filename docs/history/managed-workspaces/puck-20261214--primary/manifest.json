@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "purpose": "Exact recovery data for quiescent managed workspaces; no implementation integration claim",
+  "host": "puck",
+  "repository": "jordanhubbard/toolscheme",
+  "bundle_sha256": "5e1fc64f939ba8143758eba39f5d3f8bc8e74f9b2a3757e0cff22fd4452207e1",
+  "contexts": [
+    {
+      "identity": "2fd13db75328",
+      "head": "79538c51007ad51f01dc36a4c6872e9dc79667e9",
+      "index_sha256": "d6aa8a2f59e657a532f32c38f497b40bb6b88284c2f36a0d4453ea2619508d52",
+      "index_tree": "3d5a34a806afa47c98441e70851cb1ae5c400071",
+      "working_tree": "8c3691690cdfe3aa1397980628c7b7585f108ae5",
+      "status_z": "D  litai/.gitignore\u0000D  litai/.literate/bootstrap.json\u0000D  litai/.literate/conversion-authority.json\u0000D  litai/.literate/conversion-authority.lock\u0000D  litai/.literate/initialization-baseline.json\u0000D  litai/.literate/initialization-origin.json\u0000D  litai/.literate/original-adoption.json\u0000D  litai/.literate/repository-lineage.json\u0000D  litai/.literate/repository-lineage.lock\u0000D  litai/.literate/repository-parent.json\u0000D  litai/.literate/update-bases.json\u0000D  litai/SKILL.md\u0000D  litai/docs/adoption.md\u0000D  litai/docs/authority.md\u0000D  litai/literate.project.json\u0000?? litai/.litai-locks/a17d0bae5be23708e15ad7b3cece6f5ac5a2512ea7900fecd3d92fab1eba1506/lifecycle.lock\u0000",
+      "head_publicly_retained": false,
+      "index_public_commit": "b0a4d06db331a072681990cdb6773db0c0eaf551",
+      "working_public_commit": null,
+      "files": [
+        {
+          "path": "litai/.litai-locks/a17d0bae5be23708e15ad7b3cece6f5ac5a2512ea7900fecd3d92fab1eba1506/lifecycle.lock",
+          "mode": "100644",
+          "blob": "f76dd238ade08917e6712764a16a22005a50573d",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "size": 1
+        }
+      ],
+      "deleted": [
+        "litai/.gitignore",
+        "litai/.literate/bootstrap.json",
+        "litai/.literate/conversion-authority.json",
+        "litai/.literate/conversion-authority.lock",
+        "litai/.literate/initialization-baseline.json",
+        "litai/.literate/initialization-origin.json",
+        "litai/.literate/original-adoption.json",
+        "litai/.literate/repository-lineage.json",
+        "litai/.literate/repository-lineage.lock",
+        "litai/.literate/repository-parent.json",
+        "litai/.literate/update-bases.json",
+        "litai/SKILL.md",
+        "litai/docs/adoption.md",
+        "litai/docs/authority.md",
+        "litai/literate.project.json"
+      ],
+      "working_recovery_commit": "50eca2f1f201983f10a71a88fcac583921d769d7",
+      "local_refs": [
+        {
+          "ref": "refs/heads/main",
+          "oid": "b0a4d06db331a072681990cdb6773db0c0eaf551",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/pilot",
+          "oid": "79538c51007ad51f01dc36a4c6872e9dc79667e9",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/2fd13db75328/local/9e24c4e3bf2934e0"
+        }
+      ]
+    }
+  ],
+  "new_refs": [
+    "refs/recovery/puck/2fd13db75328/original-head",
+    "refs/recovery/puck/2fd13db75328/working",
+    "refs/recovery/puck/2fd13db75328/local/9e24c4e3bf2934e0"
+  ]
+}
